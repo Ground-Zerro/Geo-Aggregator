@@ -1,0 +1,2040 @@
+{
+  "version": 1,
+  "generated": "2026-12-11T19:00:30Z",
+  "base": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/",
+  "categories": [
+    {
+      "id": "social",
+      "name": "Соцсети"
+    },
+    {
+      "id": "messengers",
+      "name": "Мессенджеры и почта"
+    },
+    {
+      "id": "media",
+      "name": "Медиа и стриминг"
+    },
+    {
+      "id": "gaming",
+      "name": "Игры"
+    },
+    {
+      "id": "ai",
+      "name": "AI"
+    },
+    {
+      "id": "developer",
+      "name": "Разработка"
+    },
+    {
+      "id": "work",
+      "name": "Работа и офис"
+    },
+    {
+      "id": "cloud",
+      "name": "Облако и хостинг"
+    },
+    {
+      "id": "cdn",
+      "name": "CDN"
+    },
+    {
+      "id": "storage",
+      "name": "Файловые хранилища"
+    },
+    {
+      "id": "shopping",
+      "name": "Магазины"
+    },
+    {
+      "id": "finance",
+      "name": "Финансы и криптовалюты"
+    },
+    {
+      "id": "education",
+      "name": "Образование и наука"
+    },
+    {
+      "id": "forums",
+      "name": "Форумы"
+    },
+    {
+      "id": "security",
+      "name": "Безопасность и сертификаты"
+    },
+    {
+      "id": "platforms",
+      "name": "Экосистемы и устройства"
+    },
+    {
+      "id": "tools",
+      "name": "Сервисы и утилиты"
+    },
+    {
+      "id": "ru",
+      "name": "Российские сервисы"
+    },
+    {
+      "id": "adult",
+      "name": "18+",
+      "sensitive": true
+    }
+  ],
+  "services": [
+    {
+      "id": "category-social-media",
+      "name": "Все соцсети",
+      "cat": "social",
+      "icon": "lucide-globe",
+      "src": "source/c/category-social-media.txt"
+    },
+    {
+      "id": "vk",
+      "name": "ВКонтакте",
+      "cat": "social",
+      "src": "source/v/vk.txt"
+    },
+    {
+      "id": "ok",
+      "name": "Одноклассники",
+      "cat": "social",
+      "icon": "odnoklassniki",
+      "src": "source/o/ok.txt"
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "cat": "social",
+      "src": "source/f/facebook.txt"
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "cat": "social",
+      "src": "source/i/instagram.txt"
+    },
+    {
+      "id": "threads",
+      "name": "Threads",
+      "cat": "social",
+      "src": "source/t/threads.txt"
+    },
+    {
+      "id": "meta",
+      "name": "Meta (все сервисы)",
+      "cat": "social",
+      "src": "source/m/meta.txt"
+    },
+    {
+      "id": "x",
+      "name": "X (Twitter)",
+      "cat": "social",
+      "src": "source/x/x.txt"
+    },
+    {
+      "id": "bluesky",
+      "name": "Bluesky",
+      "cat": "social",
+      "src": "source/b/bluesky.txt"
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "cat": "social",
+      "src": "source/t/tiktok.txt"
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "cat": "social",
+      "src": "source/r/reddit.txt"
+    },
+    {
+      "id": "pinterest",
+      "name": "Pinterest",
+      "cat": "social",
+      "src": "source/p/pinterest.txt"
+    },
+    {
+      "id": "tumblr",
+      "name": "Tumblr",
+      "cat": "social",
+      "src": "source/t/tumblr.txt"
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "cat": "social",
+      "icon": "lucide-briefcase-business",
+      "src": "source/l/linkedin.txt"
+    },
+    {
+      "id": "medium",
+      "name": "Medium",
+      "cat": "social",
+      "src": "source/m/medium.txt"
+    },
+    {
+      "id": "patreon",
+      "name": "Patreon",
+      "cat": "social",
+      "src": "source/p/patreon.txt"
+    },
+    {
+      "id": "flickr",
+      "name": "Flickr",
+      "cat": "social",
+      "src": "source/f/flickr.txt"
+    },
+    {
+      "id": "quora",
+      "name": "Quora",
+      "cat": "social",
+      "src": "source/q/quora.txt"
+    },
+    {
+      "id": "category-communication",
+      "name": "Вся связь",
+      "cat": "messengers",
+      "icon": "lucide-globe",
+      "src": "source/c/category-communication.txt"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "cat": "messengers",
+      "src": "source/t/telegram.txt"
+    },
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp",
+      "cat": "messengers",
+      "src": "source/w/whatsapp.txt"
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "cat": "messengers",
+      "src": "source/d/discord.txt"
+    },
+    {
+      "id": "signal",
+      "name": "Signal",
+      "cat": "messengers",
+      "src": "source/s/signal.txt"
+    },
+    {
+      "id": "viber",
+      "name": "Viber",
+      "cat": "messengers",
+      "src": "source/v/viber.txt"
+    },
+    {
+      "id": "messenger",
+      "name": "Messenger",
+      "cat": "messengers",
+      "src": "source/m/messenger.txt"
+    },
+    {
+      "id": "matrix",
+      "name": "Matrix",
+      "cat": "messengers",
+      "src": "source/m/matrix.txt"
+    },
+    {
+      "id": "teamspeak",
+      "name": "TeamSpeak",
+      "cat": "messengers",
+      "src": "source/t/teamspeak.txt"
+    },
+    {
+      "id": "protonmail",
+      "name": "Proton Mail",
+      "cat": "messengers",
+      "icon": "proton",
+      "src": "source/p/protonmail.txt"
+    },
+    {
+      "id": "tutanota",
+      "name": "Tuta",
+      "cat": "messengers",
+      "src": "source/t/tutanota.txt"
+    },
+    {
+      "id": "mailru",
+      "name": "Mail.ru",
+      "cat": "messengers",
+      "icon": "maildotru",
+      "src": "source/m/mailru.txt"
+    },
+    {
+      "id": "gravatar",
+      "name": "Gravatar",
+      "cat": "messengers",
+      "src": "source/g/gravatar.txt"
+    },
+    {
+      "id": "category-media",
+      "name": "Всё медиа",
+      "cat": "media",
+      "icon": "lucide-film",
+      "src": "source/c/category-media.txt"
+    },
+    {
+      "id": "category-entertainment",
+      "name": "Всё развлекательное",
+      "cat": "media",
+      "icon": "lucide-film",
+      "src": "source/c/category-entertainment.txt"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "cat": "media",
+      "src": "source/y/youtube.txt"
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "cat": "media",
+      "src": "source/n/netflix.txt"
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch",
+      "cat": "media",
+      "src": "source/t/twitch.txt"
+    },
+    {
+      "id": "disney",
+      "name": "Disney+",
+      "cat": "media",
+      "src": "source/d/disney.txt"
+    },
+    {
+      "id": "hbo",
+      "name": "HBO",
+      "cat": "media",
+      "src": "source/h/hbo.txt"
+    },
+    {
+      "id": "hulu",
+      "name": "Hulu",
+      "cat": "media",
+      "src": "source/h/hulu.txt"
+    },
+    {
+      "id": "primevideo",
+      "name": "Prime Video",
+      "cat": "media",
+      "src": "source/p/primevideo.txt"
+    },
+    {
+      "id": "plex",
+      "name": "Plex",
+      "cat": "media",
+      "src": "source/p/plex.txt"
+    },
+    {
+      "id": "dazn",
+      "name": "DAZN",
+      "cat": "media",
+      "src": "source/d/dazn.txt"
+    },
+    {
+      "id": "vimeo",
+      "name": "Vimeo",
+      "cat": "media",
+      "src": "source/v/vimeo.txt"
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "cat": "media",
+      "src": "source/s/spotify.txt"
+    },
+    {
+      "id": "apple-music",
+      "name": "Apple Music",
+      "cat": "media",
+      "icon": "applemusic",
+      "src": "source/a/apple-music.txt"
+    },
+    {
+      "id": "deezer",
+      "name": "Deezer",
+      "cat": "media",
+      "src": "source/d/deezer.txt"
+    },
+    {
+      "id": "tidal",
+      "name": "Tidal",
+      "cat": "media",
+      "src": "source/t/tidal.txt"
+    },
+    {
+      "id": "soundcloud",
+      "name": "SoundCloud",
+      "cat": "media",
+      "src": "source/s/soundcloud.txt"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC",
+      "cat": "media",
+      "src": "source/b/bbc.txt"
+    },
+    {
+      "id": "tmdb",
+      "name": "TMDB",
+      "cat": "media",
+      "icon": "lucide-film",
+      "src": "source/t/tmdb.txt"
+    },
+    {
+      "id": "wikimedia",
+      "name": "Wikipedia",
+      "cat": "media",
+      "icon": "wikipedia",
+      "src": "source/w/wikimedia.txt"
+    },
+    {
+      "id": "kinopoisk",
+      "name": "Кинопоиск",
+      "cat": "media",
+      "src": "source/k/kinopoisk.txt"
+    },
+    {
+      "id": "kinopub",
+      "name": "Kino.pub",
+      "cat": "media",
+      "src": "source/k/kinopub.txt"
+    },
+    {
+      "id": "rutube",
+      "name": "RuTube",
+      "cat": "media",
+      "src": "source/r/rutube.txt"
+    },
+    {
+      "id": "okko",
+      "name": "Okko",
+      "cat": "media",
+      "src": "source/o/okko.txt"
+    },
+    {
+      "id": "wink",
+      "name": "Wink",
+      "cat": "media",
+      "src": "source/w/wink.txt"
+    },
+    {
+      "id": "category-public-tracker",
+      "name": "Торрент-трекеры",
+      "cat": "media",
+      "icon": "bittorrent",
+      "src": "source/c/category-public-tracker.txt"
+    },
+    {
+      "id": "rutracker",
+      "name": "RuTracker",
+      "cat": "media",
+      "src": "source/r/rutracker.txt"
+    },
+    {
+      "id": "1337x",
+      "name": "1337x",
+      "cat": "media",
+      "src": "source/1/1337x.txt"
+    },
+    {
+      "id": "piratebay",
+      "name": "The Pirate Bay",
+      "cat": "media",
+      "src": "source/p/piratebay.txt"
+    },
+    {
+      "id": "category-games",
+      "name": "Все игры",
+      "cat": "gaming",
+      "icon": "lucide-gamepad-2",
+      "src": "source/c/category-games.txt"
+    },
+    {
+      "id": "steam",
+      "name": "Steam",
+      "cat": "gaming",
+      "src": "source/s/steam.txt"
+    },
+    {
+      "id": "epicgames",
+      "name": "Epic Games",
+      "cat": "gaming",
+      "src": "source/e/epicgames.txt"
+    },
+    {
+      "id": "gog",
+      "name": "GOG",
+      "cat": "gaming",
+      "icon": "gogdotcom",
+      "src": "source/g/gog.txt"
+    },
+    {
+      "id": "origin",
+      "name": "EA App / Origin",
+      "cat": "gaming",
+      "src": "source/o/origin.txt"
+    },
+    {
+      "id": "ea",
+      "name": "EA",
+      "cat": "gaming",
+      "src": "source/e/ea.txt"
+    },
+    {
+      "id": "ubisoft",
+      "name": "Ubisoft",
+      "cat": "gaming",
+      "src": "source/u/ubisoft.txt"
+    },
+    {
+      "id": "blizzard",
+      "name": "Blizzard",
+      "cat": "gaming",
+      "icon": "lucide-gamepad-2",
+      "src": "source/b/blizzard.txt"
+    },
+    {
+      "id": "activision-blizzard",
+      "name": "Activision Blizzard",
+      "cat": "gaming",
+      "icon": "activision",
+      "src": "source/a/activision-blizzard.txt"
+    },
+    {
+      "id": "riot",
+      "name": "Riot Games",
+      "cat": "gaming",
+      "icon": "riotgames",
+      "src": "source/r/riot.txt"
+    },
+    {
+      "id": "rockstar",
+      "name": "Rockstar Games",
+      "cat": "gaming",
+      "icon": "rockstargames",
+      "src": "source/r/rockstar.txt"
+    },
+    {
+      "id": "bethesda",
+      "name": "Bethesda",
+      "cat": "gaming",
+      "src": "source/b/bethesda.txt"
+    },
+    {
+      "id": "take-two",
+      "name": "Take-Two",
+      "cat": "gaming",
+      "icon": "taketwointeractivesoftware",
+      "src": "source/t/take-two.txt"
+    },
+    {
+      "id": "2kgames",
+      "name": "2K Games",
+      "cat": "gaming",
+      "icon": "2k",
+      "src": "source/2/2kgames.txt"
+    },
+    {
+      "id": "konami",
+      "name": "Konami",
+      "cat": "gaming",
+      "src": "source/k/konami.txt"
+    },
+    {
+      "id": "nintendo",
+      "name": "Nintendo",
+      "cat": "gaming",
+      "icon": "lucide-gamepad-2",
+      "src": "source/n/nintendo.txt"
+    },
+    {
+      "id": "playstation",
+      "name": "PlayStation",
+      "cat": "gaming",
+      "src": "source/p/playstation.txt"
+    },
+    {
+      "id": "xbox",
+      "name": "Xbox",
+      "cat": "gaming",
+      "src": "source/x/xbox.txt"
+    },
+    {
+      "id": "roblox",
+      "name": "Roblox",
+      "cat": "gaming",
+      "src": "source/r/roblox.txt"
+    },
+    {
+      "id": "mojang",
+      "name": "Minecraft",
+      "cat": "gaming",
+      "icon": "minecraft",
+      "src": "source/m/mojang.txt"
+    },
+    {
+      "id": "supercell",
+      "name": "Supercell",
+      "cat": "gaming",
+      "src": "source/s/supercell.txt"
+    },
+    {
+      "id": "wargaming",
+      "name": "Wargaming",
+      "cat": "gaming",
+      "src": "source/w/wargaming.txt"
+    },
+    {
+      "id": "gaijin",
+      "name": "Gaijin",
+      "cat": "gaming",
+      "src": "source/g/gaijin.txt"
+    },
+    {
+      "id": "hoyoverse",
+      "name": "HoYoverse",
+      "cat": "gaming",
+      "src": "source/h/hoyoverse.txt"
+    },
+    {
+      "id": "pubg",
+      "name": "PUBG",
+      "cat": "gaming",
+      "src": "source/p/pubg.txt"
+    },
+    {
+      "id": "escapefromtarkov",
+      "name": "Escape from Tarkov",
+      "cat": "gaming",
+      "icon": "lucide-gamepad-2",
+      "src": "source/e/escapefromtarkov.txt"
+    },
+    {
+      "id": "vrchat",
+      "name": "VRChat",
+      "cat": "gaming",
+      "src": "source/v/vrchat.txt"
+    },
+    {
+      "id": "oculus",
+      "name": "Oculus / Quest",
+      "cat": "gaming",
+      "src": "source/o/oculus.txt"
+    },
+    {
+      "id": "faceit",
+      "name": "FACEIT",
+      "cat": "gaming",
+      "src": "source/f/faceit.txt"
+    },
+    {
+      "id": "curseforge",
+      "name": "CurseForge",
+      "cat": "gaming",
+      "src": "source/c/curseforge.txt"
+    },
+    {
+      "id": "modrinth",
+      "name": "Modrinth",
+      "cat": "gaming",
+      "src": "source/m/modrinth.txt"
+    },
+    {
+      "id": "itchio",
+      "name": "itch.io",
+      "cat": "gaming",
+      "icon": "itchdotio",
+      "src": "source/i/itchio.txt"
+    },
+    {
+      "id": "humblebundle",
+      "name": "Humble Bundle",
+      "cat": "gaming",
+      "src": "source/h/humblebundle.txt"
+    },
+    {
+      "id": "category-ai",
+      "name": "Все AI-сервисы",
+      "cat": "ai",
+      "icon": "lucide-sparkles",
+      "src": "source/c/category-ai.txt"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "cat": "ai",
+      "src": "source/o/openai.txt"
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic / Claude",
+      "cat": "ai",
+      "src": "source/a/anthropic.txt"
+    },
+    {
+      "id": "google-gemini",
+      "name": "Gemini",
+      "cat": "ai",
+      "icon": "googlegemini",
+      "src": "source/g/google-gemini.txt"
+    },
+    {
+      "id": "google-deepmind",
+      "name": "DeepMind",
+      "cat": "ai",
+      "icon": "deepmind",
+      "src": "source/g/google-deepmind.txt"
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "cat": "ai",
+      "icon": "githubcopilot",
+      "src": "source/g/github-copilot.txt"
+    },
+    {
+      "id": "xai",
+      "name": "Grok (xAI)",
+      "cat": "ai",
+      "icon": "x",
+      "src": "source/x/xai.txt"
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "cat": "ai",
+      "src": "source/p/perplexity.txt"
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "cat": "ai",
+      "src": "source/d/deepseek.txt"
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face",
+      "cat": "ai",
+      "src": "source/h/huggingface.txt"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "cat": "ai",
+      "src": "source/c/cursor.txt"
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf",
+      "cat": "ai",
+      "src": "source/w/windsurf.txt"
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "cat": "ai",
+      "src": "source/e/elevenlabs.txt"
+    },
+    {
+      "id": "poe",
+      "name": "Poe",
+      "cat": "ai",
+      "src": "source/p/poe.txt"
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "cat": "ai",
+      "src": "source/g/groq.txt"
+    },
+    {
+      "id": "category-dev",
+      "name": "Всё для разработки",
+      "cat": "developer",
+      "icon": "lucide-cpu",
+      "src": "source/c/category-dev.txt"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "cat": "developer",
+      "src": "source/g/github.txt"
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "cat": "developer",
+      "src": "source/g/gitlab.txt"
+    },
+    {
+      "id": "codeberg",
+      "name": "Codeberg",
+      "cat": "developer",
+      "src": "source/c/codeberg.txt"
+    },
+    {
+      "id": "stackexchange",
+      "name": "Stack Exchange",
+      "cat": "developer",
+      "src": "source/s/stackexchange.txt"
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "cat": "developer",
+      "src": "source/d/docker.txt"
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "cat": "developer",
+      "src": "source/k/kubernetes.txt"
+    },
+    {
+      "id": "npmjs",
+      "name": "npm",
+      "cat": "developer",
+      "icon": "npm",
+      "src": "source/n/npmjs.txt"
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "cat": "developer",
+      "icon": "nodedotjs",
+      "src": "source/n/nodejs.txt"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "cat": "developer",
+      "src": "source/p/python.txt"
+    },
+    {
+      "id": "golang",
+      "name": "Go",
+      "cat": "developer",
+      "icon": "go",
+      "src": "source/g/golang.txt"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "cat": "developer",
+      "src": "source/r/rust.txt"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "cat": "developer",
+      "src": "source/r/ruby.txt"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "cat": "developer",
+      "src": "source/j/java.txt"
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "cat": "developer",
+      "src": "source/s/swift.txt"
+    },
+    {
+      "id": "dart",
+      "name": "Dart",
+      "cat": "developer",
+      "src": "source/d/dart.txt"
+    },
+    {
+      "id": "flutter",
+      "name": "Flutter",
+      "cat": "developer",
+      "src": "source/f/flutter.txt"
+    },
+    {
+      "id": "android",
+      "name": "Android",
+      "cat": "developer",
+      "src": "source/a/android.txt"
+    },
+    {
+      "id": "jetbrains",
+      "name": "JetBrains",
+      "cat": "developer",
+      "src": "source/j/jetbrains.txt"
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "cat": "developer",
+      "src": "source/v/vercel.txt"
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "cat": "developer",
+      "src": "source/s/sentry.txt"
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "cat": "developer",
+      "src": "source/m/mongodb.txt"
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "cat": "developer",
+      "src": "source/r/redis.txt"
+    },
+    {
+      "id": "nginx",
+      "name": "nginx",
+      "cat": "developer",
+      "src": "source/n/nginx.txt"
+    },
+    {
+      "id": "homebrew",
+      "name": "Homebrew",
+      "cat": "developer",
+      "src": "source/h/homebrew.txt"
+    },
+    {
+      "id": "archlinux",
+      "name": "Arch Linux",
+      "cat": "developer",
+      "src": "source/a/archlinux.txt"
+    },
+    {
+      "id": "debian",
+      "name": "Debian",
+      "cat": "developer",
+      "src": "source/d/debian.txt"
+    },
+    {
+      "id": "ubuntu",
+      "name": "Ubuntu",
+      "cat": "developer",
+      "src": "source/u/ubuntu.txt"
+    },
+    {
+      "id": "fedora",
+      "name": "Fedora",
+      "cat": "developer",
+      "src": "source/f/fedora.txt"
+    },
+    {
+      "id": "redhat",
+      "name": "Red Hat",
+      "cat": "developer",
+      "src": "source/r/redhat.txt"
+    },
+    {
+      "id": "nixos",
+      "name": "NixOS",
+      "cat": "developer",
+      "src": "source/n/nixos.txt"
+    },
+    {
+      "id": "openwrt",
+      "name": "OpenWrt",
+      "cat": "developer",
+      "src": "source/o/openwrt.txt"
+    },
+    {
+      "id": "kernel",
+      "name": "Linux Kernel",
+      "cat": "developer",
+      "icon": "linux",
+      "src": "source/k/kernel.txt"
+    },
+    {
+      "id": "wordpress",
+      "name": "WordPress",
+      "cat": "developer",
+      "src": "source/w/wordpress.txt"
+    },
+    {
+      "id": "unity",
+      "name": "Unity",
+      "cat": "developer",
+      "src": "source/u/unity.txt"
+    },
+    {
+      "id": "hashicorp",
+      "name": "HashiCorp",
+      "cat": "developer",
+      "src": "source/h/hashicorp.txt"
+    },
+    {
+      "id": "gitbook",
+      "name": "GitBook",
+      "cat": "developer",
+      "src": "source/g/gitbook.txt"
+    },
+    {
+      "id": "readthedocs",
+      "name": "Read the Docs",
+      "cat": "developer",
+      "src": "source/r/readthedocs.txt"
+    },
+    {
+      "id": "canonical",
+      "name": "Canonical",
+      "cat": "developer",
+      "src": "source/c/canonical.txt"
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "cat": "work",
+      "src": "source/s/slack.txt"
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "cat": "work",
+      "src": "source/z/zoom.txt"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "cat": "work",
+      "src": "source/n/notion.txt"
+    },
+    {
+      "id": "trello",
+      "name": "Trello",
+      "cat": "work",
+      "src": "source/t/trello.txt"
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian",
+      "cat": "work",
+      "src": "source/a/atlassian.txt"
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "cat": "work",
+      "src": "source/f/figma.txt"
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "cat": "work",
+      "src": "source/c/canva.txt"
+    },
+    {
+      "id": "adobe",
+      "name": "Adobe",
+      "cat": "work",
+      "src": "source/a/adobe.txt"
+    },
+    {
+      "id": "teamviewer",
+      "name": "TeamViewer",
+      "cat": "work",
+      "src": "source/t/teamviewer.txt"
+    },
+    {
+      "id": "category-remote-control",
+      "name": "Удалённый доступ",
+      "cat": "work",
+      "icon": "lucide-globe",
+      "src": "source/c/category-remote-control.txt"
+    },
+    {
+      "id": "discourse",
+      "name": "Discourse",
+      "cat": "work",
+      "src": "source/d/discourse.txt"
+    },
+    {
+      "id": "aws",
+      "name": "Amazon AWS",
+      "cat": "cloud",
+      "icon": "amazonwebservices",
+      "src": "source/a/aws.txt"
+    },
+    {
+      "id": "azure",
+      "name": "Microsoft Azure",
+      "cat": "cloud",
+      "src": "source/a/azure.txt"
+    },
+    {
+      "id": "oracle",
+      "name": "Oracle",
+      "cat": "cloud",
+      "src": "source/o/oracle.txt"
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean",
+      "cat": "cloud",
+      "src": "source/d/digitalocean.txt"
+    },
+    {
+      "id": "hetzner",
+      "name": "Hetzner",
+      "cat": "cloud",
+      "src": "source/h/hetzner.txt"
+    },
+    {
+      "id": "heroku",
+      "name": "Heroku",
+      "cat": "cloud",
+      "src": "source/h/heroku.txt"
+    },
+    {
+      "id": "netlify",
+      "name": "Netlify",
+      "cat": "cloud",
+      "src": "source/n/netlify.txt"
+    },
+    {
+      "id": "firebase",
+      "name": "Firebase",
+      "cat": "cloud",
+      "src": "source/f/firebase.txt"
+    },
+    {
+      "id": "category-cdn",
+      "name": "Все CDN",
+      "cat": "cdn",
+      "icon": "lucide-globe",
+      "src": "source/c/category-cdn.txt"
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "cat": "cdn",
+      "src": "source/c/cloudflare.txt"
+    },
+    {
+      "id": "akamai",
+      "name": "Akamai",
+      "cat": "cdn",
+      "src": "source/a/akamai.txt"
+    },
+    {
+      "id": "fastly",
+      "name": "Fastly",
+      "cat": "cdn",
+      "src": "source/f/fastly.txt"
+    },
+    {
+      "id": "jsdelivr",
+      "name": "jsDelivr",
+      "cat": "cdn",
+      "src": "source/j/jsdelivr.txt"
+    },
+    {
+      "id": "cdn77",
+      "name": "CDN77",
+      "cat": "cdn",
+      "src": "source/c/cdn77.txt"
+    },
+    {
+      "id": "stackpath",
+      "name": "StackPath",
+      "cat": "cdn",
+      "src": "source/s/stackpath.txt"
+    },
+    {
+      "id": "limelight",
+      "name": "Limelight",
+      "cat": "cdn",
+      "src": "source/l/limelight.txt"
+    },
+    {
+      "id": "imgix",
+      "name": "imgix",
+      "cat": "cdn",
+      "src": "source/i/imgix.txt"
+    },
+    {
+      "id": "category-netdisk",
+      "name": "Все хранилища",
+      "cat": "storage",
+      "icon": "lucide-globe",
+      "src": "source/c/category-netdisk.txt"
+    },
+    {
+      "id": "dropbox",
+      "name": "Dropbox",
+      "cat": "storage",
+      "src": "source/d/dropbox.txt"
+    },
+    {
+      "id": "onedrive",
+      "name": "OneDrive",
+      "cat": "storage",
+      "src": "source/o/onedrive.txt"
+    },
+    {
+      "id": "icloud",
+      "name": "iCloud",
+      "cat": "storage",
+      "src": "source/i/icloud.txt"
+    },
+    {
+      "id": "mega",
+      "name": "MEGA",
+      "cat": "storage",
+      "src": "source/m/mega.txt"
+    },
+    {
+      "id": "terabox",
+      "name": "TeraBox",
+      "cat": "storage",
+      "src": "source/t/terabox.txt"
+    },
+    {
+      "id": "pikpak",
+      "name": "PikPak",
+      "cat": "storage",
+      "src": "source/p/pikpak.txt"
+    },
+    {
+      "id": "category-ecommerce",
+      "name": "Все магазины",
+      "cat": "shopping",
+      "icon": "lucide-globe",
+      "src": "source/c/category-ecommerce.txt"
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "cat": "shopping",
+      "src": "source/a/amazon.txt"
+    },
+    {
+      "id": "ebay",
+      "name": "eBay",
+      "cat": "shopping",
+      "src": "source/e/ebay.txt"
+    },
+    {
+      "id": "ozon",
+      "name": "Ozon",
+      "cat": "shopping",
+      "src": "source/o/ozon.txt"
+    },
+    {
+      "id": "wildberries",
+      "name": "Wildberries",
+      "cat": "shopping",
+      "src": "source/w/wildberries.txt"
+    },
+    {
+      "id": "avito",
+      "name": "Avito",
+      "cat": "shopping",
+      "src": "source/a/avito.txt"
+    },
+    {
+      "id": "cian",
+      "name": "Циан",
+      "cat": "shopping",
+      "src": "source/c/cian.txt"
+    },
+    {
+      "id": "autoru",
+      "name": "Авто.ру",
+      "cat": "shopping",
+      "src": "source/a/autoru.txt"
+    },
+    {
+      "id": "x5",
+      "name": "X5 Group",
+      "cat": "shopping",
+      "src": "source/x/x5.txt"
+    },
+    {
+      "id": "magnit",
+      "name": "Магнит",
+      "cat": "shopping",
+      "src": "source/m/magnit.txt"
+    },
+    {
+      "id": "mvideo",
+      "name": "М.Видео",
+      "cat": "shopping",
+      "src": "source/m/mvideo.txt"
+    },
+    {
+      "id": "funpay",
+      "name": "FunPay",
+      "cat": "shopping",
+      "src": "source/f/funpay.txt"
+    },
+    {
+      "id": "ggsel",
+      "name": "GGSel",
+      "cat": "shopping",
+      "src": "source/g/ggsel.txt"
+    },
+    {
+      "id": "eneba",
+      "name": "Eneba",
+      "cat": "shopping",
+      "src": "source/e/eneba.txt"
+    },
+    {
+      "id": "flowwow",
+      "name": "Flowwow",
+      "cat": "shopping",
+      "src": "source/f/flowwow.txt"
+    },
+    {
+      "id": "ikea",
+      "name": "IKEA",
+      "cat": "shopping",
+      "src": "source/i/ikea.txt"
+    },
+    {
+      "id": "nike",
+      "name": "Nike",
+      "cat": "shopping",
+      "src": "source/n/nike.txt"
+    },
+    {
+      "id": "adidas",
+      "name": "Adidas",
+      "cat": "shopping",
+      "src": "source/a/adidas.txt"
+    },
+    {
+      "id": "booking",
+      "name": "Booking.com",
+      "cat": "shopping",
+      "icon": "bookingdotcom",
+      "src": "source/b/booking.txt"
+    },
+    {
+      "id": "airbnb",
+      "name": "Airbnb",
+      "cat": "shopping",
+      "src": "source/a/airbnb.txt"
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "cat": "shopping",
+      "src": "source/s/shopify.txt"
+    },
+    {
+      "id": "walmart",
+      "name": "Walmart",
+      "cat": "shopping",
+      "src": "source/w/walmart.txt"
+    },
+    {
+      "id": "bestbuy",
+      "name": "Best Buy",
+      "cat": "shopping",
+      "src": "source/b/bestbuy.txt"
+    },
+    {
+      "id": "craigslist",
+      "name": "Craigslist",
+      "cat": "shopping",
+      "src": "source/c/craigslist.txt"
+    },
+    {
+      "id": "aviasales",
+      "name": "Aviasales",
+      "cat": "shopping",
+      "src": "source/a/aviasales.txt"
+    },
+    {
+      "id": "category-finance",
+      "name": "Все финансы",
+      "cat": "finance",
+      "icon": "lucide-globe",
+      "src": "source/c/category-finance.txt"
+    },
+    {
+      "id": "category-cryptocurrency",
+      "name": "Все криптосервисы",
+      "cat": "finance",
+      "icon": "lucide-globe",
+      "src": "source/c/category-cryptocurrency.txt"
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal",
+      "cat": "finance",
+      "src": "source/p/paypal.txt"
+    },
+    {
+      "id": "visa",
+      "name": "Visa",
+      "cat": "finance",
+      "src": "source/v/visa.txt"
+    },
+    {
+      "id": "mastercard",
+      "name": "Mastercard",
+      "cat": "finance",
+      "src": "source/m/mastercard.txt"
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "cat": "finance",
+      "src": "source/s/stripe.txt"
+    },
+    {
+      "id": "wise",
+      "name": "Wise",
+      "cat": "finance",
+      "src": "source/w/wise.txt"
+    },
+    {
+      "id": "sber",
+      "name": "Сбер",
+      "cat": "finance",
+      "icon": "sberbank",
+      "src": "source/s/sber.txt"
+    },
+    {
+      "id": "tbank-ru",
+      "name": "Т-Банк",
+      "cat": "finance",
+      "icon": "tinkoff",
+      "src": "source/t/tbank-ru.txt"
+    },
+    {
+      "id": "binance",
+      "name": "Binance",
+      "cat": "finance",
+      "src": "source/b/binance.txt"
+    },
+    {
+      "id": "bybit",
+      "name": "Bybit",
+      "cat": "finance",
+      "src": "source/b/bybit.txt"
+    },
+    {
+      "id": "okx",
+      "name": "OKX",
+      "cat": "finance",
+      "src": "source/o/okx.txt"
+    },
+    {
+      "id": "kraken",
+      "name": "Kraken",
+      "cat": "finance",
+      "src": "source/k/kraken.txt"
+    },
+    {
+      "id": "ethereum",
+      "name": "Ethereum",
+      "cat": "finance",
+      "src": "source/e/ethereum.txt"
+    },
+    {
+      "id": "trustwallet",
+      "name": "Trust Wallet",
+      "cat": "finance",
+      "src": "source/t/trustwallet.txt"
+    },
+    {
+      "id": "bestchange",
+      "name": "BestChange",
+      "cat": "finance",
+      "src": "source/b/bestchange.txt"
+    },
+    {
+      "id": "category-scholar",
+      "name": "Всё образование",
+      "cat": "education",
+      "icon": "lucide-globe",
+      "src": "source/c/category-scholar.txt"
+    },
+    {
+      "id": "google-scholar",
+      "name": "Google Scholar",
+      "cat": "education",
+      "icon": "googlescholar",
+      "src": "source/g/google-scholar.txt"
+    },
+    {
+      "id": "sci-hub",
+      "name": "Sci-Hub",
+      "cat": "education",
+      "icon": "scihub",
+      "src": "source/s/sci-hub.txt"
+    },
+    {
+      "id": "z-library",
+      "name": "Z-Library",
+      "cat": "education",
+      "icon": "zlibrary",
+      "src": "source/z/z-library.txt"
+    },
+    {
+      "id": "libgen",
+      "name": "Library Genesis",
+      "cat": "education",
+      "src": "source/l/libgen.txt"
+    },
+    {
+      "id": "coursera",
+      "name": "Coursera",
+      "cat": "education",
+      "src": "source/c/coursera.txt"
+    },
+    {
+      "id": "udemy",
+      "name": "Udemy",
+      "cat": "education",
+      "src": "source/u/udemy.txt"
+    },
+    {
+      "id": "duolingo",
+      "name": "Duolingo",
+      "cat": "education",
+      "src": "source/d/duolingo.txt"
+    },
+    {
+      "id": "khanacademy",
+      "name": "Khan Academy",
+      "cat": "education",
+      "src": "source/k/khanacademy.txt"
+    },
+    {
+      "id": "ieee",
+      "name": "IEEE",
+      "cat": "education",
+      "src": "source/i/ieee.txt"
+    },
+    {
+      "id": "elsevier",
+      "name": "Elsevier",
+      "cat": "education",
+      "src": "source/e/elsevier.txt"
+    },
+    {
+      "id": "springer",
+      "name": "Springer",
+      "cat": "education",
+      "src": "source/s/springer.txt"
+    },
+    {
+      "id": "cambridge",
+      "name": "Cambridge",
+      "cat": "education",
+      "src": "source/c/cambridge.txt"
+    },
+    {
+      "id": "mit",
+      "name": "MIT",
+      "cat": "education",
+      "src": "source/m/mit.txt"
+    },
+    {
+      "id": "doi",
+      "name": "DOI",
+      "cat": "education",
+      "src": "source/d/doi.txt"
+    },
+    {
+      "id": "internet-archive",
+      "name": "Internet Archive",
+      "cat": "education",
+      "icon": "internetarchive",
+      "src": "source/i/internet-archive.txt"
+    },
+    {
+      "id": "category-forums",
+      "name": "Все форумы",
+      "cat": "forums",
+      "icon": "lucide-globe",
+      "src": "source/c/category-forums.txt"
+    },
+    {
+      "id": "habr",
+      "name": "Habr",
+      "cat": "forums",
+      "src": "source/h/habr.txt"
+    },
+    {
+      "id": "4pda",
+      "name": "4PDA",
+      "cat": "forums",
+      "src": "source/4/4pda.txt"
+    },
+    {
+      "id": "dzen",
+      "name": "Дзен",
+      "cat": "forums",
+      "src": "source/d/dzen.txt"
+    },
+    {
+      "id": "livejournal",
+      "name": "LiveJournal",
+      "cat": "forums",
+      "src": "source/l/livejournal.txt"
+    },
+    {
+      "id": "2ch",
+      "name": "2ch",
+      "cat": "forums",
+      "src": "source/2/2ch.txt"
+    },
+    {
+      "id": "4chan",
+      "name": "4chan",
+      "cat": "forums",
+      "src": "source/4/4chan.txt"
+    },
+    {
+      "id": "xda",
+      "name": "XDA Developers",
+      "cat": "forums",
+      "icon": "xdadevelopers",
+      "src": "source/x/xda.txt"
+    },
+    {
+      "id": "linuxdo",
+      "name": "Linux.do",
+      "cat": "forums",
+      "src": "source/l/linuxdo.txt"
+    },
+    {
+      "id": "nodeseek",
+      "name": "NodeSeek",
+      "cat": "forums",
+      "src": "source/n/nodeseek.txt"
+    },
+    {
+      "id": "category-cas",
+      "name": "Все УЦ",
+      "cat": "security",
+      "icon": "lucide-globe",
+      "src": "source/c/category-cas.txt"
+    },
+    {
+      "id": "letsencrypt",
+      "name": "Let's Encrypt",
+      "cat": "security",
+      "src": "source/l/letsencrypt.txt"
+    },
+    {
+      "id": "digicert",
+      "name": "DigiCert",
+      "cat": "security",
+      "src": "source/d/digicert.txt"
+    },
+    {
+      "id": "globalsign",
+      "name": "GlobalSign",
+      "cat": "security",
+      "src": "source/g/globalsign.txt"
+    },
+    {
+      "id": "sectigo",
+      "name": "Sectigo",
+      "cat": "security",
+      "src": "source/s/sectigo.txt"
+    },
+    {
+      "id": "amazontrust",
+      "name": "Amazon Trust",
+      "cat": "security",
+      "src": "source/a/amazontrust.txt"
+    },
+    {
+      "id": "google-trust-services",
+      "name": "Google Trust Services",
+      "cat": "security",
+      "icon": "google",
+      "src": "source/g/google-trust-services.txt"
+    },
+    {
+      "id": "category-antivirus",
+      "name": "Все антивирусы",
+      "cat": "security",
+      "icon": "lucide-globe",
+      "src": "source/c/category-antivirus.txt"
+    },
+    {
+      "id": "kaspersky",
+      "name": "Kaspersky",
+      "cat": "security",
+      "src": "source/k/kaspersky.txt"
+    },
+    {
+      "id": "drweb",
+      "name": "Dr.Web",
+      "cat": "security",
+      "src": "source/d/drweb.txt"
+    },
+    {
+      "id": "eset",
+      "name": "ESET",
+      "cat": "security",
+      "src": "source/e/eset.txt"
+    },
+    {
+      "id": "bitwarden",
+      "name": "Bitwarden",
+      "cat": "security",
+      "src": "source/b/bitwarden.txt"
+    },
+    {
+      "id": "agilebits",
+      "name": "1Password",
+      "cat": "security",
+      "icon": "1password",
+      "src": "source/a/agilebits.txt"
+    },
+    {
+      "id": "lastpass",
+      "name": "LastPass",
+      "cat": "security",
+      "src": "source/l/lastpass.txt"
+    },
+    {
+      "id": "haveibeenpwned",
+      "name": "Have I Been Pwned",
+      "cat": "security",
+      "src": "source/h/haveibeenpwned.txt"
+    },
+    {
+      "id": "torproject",
+      "name": "Tor Project",
+      "cat": "security",
+      "src": "source/t/torproject.txt"
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "cat": "platforms",
+      "src": "source/g/google.txt"
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "cat": "platforms",
+      "src": "source/a/apple.txt"
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "cat": "platforms",
+      "src": "source/m/microsoft.txt"
+    },
+    {
+      "id": "yandex",
+      "name": "Яндекс",
+      "cat": "platforms",
+      "src": "source/y/yandex.txt"
+    },
+    {
+      "id": "samsung",
+      "name": "Samsung",
+      "cat": "platforms",
+      "src": "source/s/samsung.txt"
+    },
+    {
+      "id": "xiaomi",
+      "name": "Xiaomi IoT / Mi Home",
+      "cat": "platforms",
+      "src": "source/x/xiaomi.txt"
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA",
+      "cat": "platforms",
+      "src": "source/n/nvidia.txt"
+    },
+    {
+      "id": "intel",
+      "name": "Intel",
+      "cat": "platforms",
+      "src": "source/i/intel.txt"
+    },
+    {
+      "id": "amd",
+      "name": "AMD",
+      "cat": "platforms",
+      "src": "source/a/amd.txt"
+    },
+    {
+      "id": "google-play",
+      "name": "Google Play",
+      "cat": "platforms",
+      "icon": "googleplay",
+      "src": "source/g/google-play.txt"
+    },
+    {
+      "id": "f-droid",
+      "name": "F-Droid",
+      "cat": "platforms",
+      "icon": "fdroid",
+      "src": "source/f/f-droid.txt"
+    },
+    {
+      "id": "apkpure",
+      "name": "APKPure",
+      "cat": "platforms",
+      "src": "source/a/apkpure.txt"
+    },
+    {
+      "id": "duckduckgo",
+      "name": "DuckDuckGo",
+      "cat": "tools",
+      "src": "source/d/duckduckgo.txt"
+    },
+    {
+      "id": "firefox",
+      "name": "Firefox",
+      "cat": "tools",
+      "icon": "firefoxbrowser",
+      "src": "source/f/firefox.txt"
+    },
+    {
+      "id": "category-browser",
+      "name": "Все браузеры",
+      "cat": "tools",
+      "icon": "lucide-globe",
+      "src": "source/c/category-browser.txt"
+    },
+    {
+      "id": "category-speedtest",
+      "name": "Замер скорости",
+      "cat": "tools",
+      "icon": "lucide-globe",
+      "src": "source/c/category-speedtest.txt"
+    },
+    {
+      "id": "speedtest",
+      "name": "Speedtest",
+      "cat": "tools",
+      "src": "source/s/speedtest.txt"
+    },
+    {
+      "id": "ookla-speedtest",
+      "name": "Ookla Speedtest",
+      "cat": "tools",
+      "icon": "speedtest",
+      "src": "source/o/ookla-speedtest.txt"
+    },
+    {
+      "id": "category-ip-geo-detect",
+      "name": "Определение IP",
+      "cat": "tools",
+      "icon": "lucide-globe",
+      "src": "source/c/category-ip-geo-detect.txt"
+    },
+    {
+      "id": "category-ddns",
+      "name": "Все DDNS",
+      "cat": "tools",
+      "icon": "lucide-globe",
+      "src": "source/c/category-ddns.txt"
+    },
+    {
+      "id": "noip",
+      "name": "No-IP",
+      "cat": "tools",
+      "src": "source/n/noip.txt"
+    },
+    {
+      "id": "dynu",
+      "name": "Dynu",
+      "cat": "tools",
+      "src": "source/d/dynu.txt"
+    },
+    {
+      "id": "category-doh",
+      "name": "DNS over HTTPS",
+      "cat": "tools",
+      "icon": "lucide-globe",
+      "src": "source/c/category-doh.txt"
+    },
+    {
+      "id": "category-ntp",
+      "name": "NTP-серверы",
+      "cat": "tools",
+      "icon": "lucide-globe",
+      "src": "source/c/category-ntp.txt"
+    },
+    {
+      "id": "category-stun",
+      "name": "STUN-серверы",
+      "cat": "tools",
+      "icon": "lucide-globe",
+      "src": "source/c/category-stun.txt"
+    },
+    {
+      "id": "category-urlshortner",
+      "name": "Сокращатели ссылок",
+      "cat": "tools",
+      "icon": "lucide-globe",
+      "src": "source/c/category-urlshortner.txt"
+    },
+    {
+      "id": "bitly",
+      "name": "Bitly",
+      "cat": "tools",
+      "src": "source/b/bitly.txt"
+    },
+    {
+      "id": "tinyurl",
+      "name": "TinyURL",
+      "cat": "tools",
+      "src": "source/t/tinyurl.txt"
+    },
+    {
+      "id": "tailscale",
+      "name": "Tailscale",
+      "cat": "tools",
+      "src": "source/t/tailscale.txt"
+    },
+    {
+      "id": "ngrok",
+      "name": "ngrok",
+      "cat": "tools",
+      "src": "source/n/ngrok.txt"
+    },
+    {
+      "id": "category-web-archive",
+      "name": "Веб-архивы",
+      "cat": "tools",
+      "icon": "lucide-globe",
+      "src": "source/c/category-web-archive.txt"
+    },
+    {
+      "id": "archive",
+      "name": "Archive.org",
+      "cat": "tools",
+      "icon": "internetarchive",
+      "src": "source/a/archive.txt"
+    },
+    {
+      "id": "archivetoday",
+      "name": "archive.today",
+      "cat": "tools",
+      "src": "source/a/archivetoday.txt"
+    },
+    {
+      "id": "category-ru",
+      "name": "Все российские сервисы",
+      "cat": "ru",
+      "icon": "lucide-globe",
+      "src": "source/c/category-ru.txt"
+    },
+    {
+      "id": "itDog-russia-outside",
+      "name": "Доступны только из РФ",
+      "cat": "ru",
+      "icon": "lucide-globe",
+      "src": "source/i/itDog-russia-outside.txt"
+    },
+    {
+      "id": "itDog-russia-inside",
+      "name": "Недоступны из РФ",
+      "cat": "ru",
+      "icon": "lucide-globe",
+      "src": "source/i/itDog-russia-inside.txt"
+    },
+    {
+      "id": "category-gov-ru",
+      "name": "Госуслуги и ведомства",
+      "cat": "ru",
+      "icon": "lucide-globe",
+      "src": "source/c/category-gov-ru.txt"
+    },
+    {
+      "id": "category-bank-ru",
+      "name": "Банки РФ",
+      "cat": "ru",
+      "icon": "lucide-globe",
+      "src": "source/c/category-bank-ru.txt"
+    },
+    {
+      "id": "category-ecommerce-ru",
+      "name": "Магазины РФ",
+      "cat": "ru",
+      "icon": "lucide-globe",
+      "src": "source/c/category-ecommerce-ru.txt"
+    },
+    {
+      "id": "category-retail-ru",
+      "name": "Ритейл РФ",
+      "cat": "ru",
+      "icon": "lucide-globe",
+      "src": "source/c/category-retail-ru.txt"
+    },
+    {
+      "id": "category-media-ru",
+      "name": "СМИ РФ",
+      "cat": "ru",
+      "icon": "lucide-film",
+      "src": "source/c/category-media-ru.txt"
+    },
+    {
+      "id": "category-entertainment-ru",
+      "name": "Развлечения РФ",
+      "cat": "ru",
+      "icon": "lucide-film",
+      "src": "source/c/category-entertainment-ru.txt"
+    },
+    {
+      "id": "category-tech-media-ru",
+      "name": "IT-медиа РФ",
+      "cat": "ru",
+      "icon": "lucide-globe",
+      "src": "source/c/category-tech-media-ru.txt"
+    },
+    {
+      "id": "category-travel-ru",
+      "name": "Путешествия РФ",
+      "cat": "ru",
+      "icon": "lucide-globe",
+      "src": "source/c/category-travel-ru.txt"
+    },
+    {
+      "id": "category-betting-ru",
+      "name": "Ставки РФ",
+      "cat": "ru",
+      "icon": "lucide-globe",
+      "src": "source/c/category-betting-ru.txt"
+    },
+    {
+      "id": "mosmetro",
+      "name": "Московское метро",
+      "cat": "ru",
+      "src": "source/m/mosmetro.txt"
+    },
+    {
+      "id": "category-porn",
+      "name": "Всё 18+",
+      "cat": "adult",
+      "icon": "lucide-globe",
+      "src": "source/c/category-porn.txt"
+    }
+  ]
+}
