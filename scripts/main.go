@@ -9,7 +9,6 @@ import (
 	"net"
 	"net/http"
 	"os"
-	"path/filepath"
 	"regexp"
 	"sort"
 	"strings"
@@ -323,8 +322,6 @@ func main() {
 		}
 	}
 
-	const maxPerFolder = 900
-
 	fmt.Println("=== Запись sourceN/ ===")
 	validTags := make([]string, 0)
 	for _, tag := range all.sortedKeys() {
@@ -337,27 +334,16 @@ func main() {
 		validTags = append(validTags, tag)
 	}
 
-	totalFolders := (len(validTags) + maxPerFolder - 1) / maxPerFolder
-	if totalFolders == 0 {
-		totalFolders = 1
+	tagFolder, err := updateTagFolders("db", validTags)
+	if err != nil {
+		fmt.Fprintln(os.Stderr, err)
+		os.Exit(1)
 	}
-	for i := 1; i <= totalFolders+10; i++ {
-		os.RemoveAll(fmt.Sprintf("source%d", i))
+	if err := writeTextLists(".", all, validTags, tagFolder); err != nil {
+		fmt.Fprintln(os.Stderr, err)
+		os.Exit(1)
 	}
-	for i := 1; i <= totalFolders; i++ {
-		os.MkdirAll(fmt.Sprintf("source%d", i), 0755)
-	}
-
-	tagFolder := make(map[string]int)
-	for idx, tag := range validTags {
-		folderNum := idx/maxPerFolder + 1
-		tagFolder[tag] = folderNum
-		entries := all[tag].sorted()
-		path := filepath.Join(fmt.Sprintf("source%d", folderNum), tag+".txt")
-		content := strings.Join(entries, "\n") + "\n"
-		os.WriteFile(path, []byte(content), 0644)
-	}
-	fmt.Printf("  записано %d тегов в %d папках\n", len(validTags), totalFolders)
+	fmt.Printf("  записано %d тегов\n", len(validTags))
 
 	fmt.Println("=== Генерация db/ ===")
 	repo := os.Getenv("GEO_REPO")
@@ -371,7 +357,7 @@ func main() {
 	index := make(map[string]string)
 	for _, tag := range validTags {
 		folderNum := tagFolder[tag]
-		index[tag] = fmt.Sprintf("https://raw.githubusercontent.com/%s/%s/source%d/%s.txt", repo, branch, folderNum, tag)
+		index[tag] = fmt.Sprintf("https://raw.githubusercontent.com/%s/%s/%s", repo, branch, textListPath(tag, folderNum))
 	}
 	jsonData, _ := json.MarshalIndent(index, "", "  ")
 	os.MkdirAll("db", 0755)

@@ -22,8 +22,8 @@ jobs:
           go-version: '1.22'
           cache-dependency-path: scripts/go.sum
 
-      - name: Build
-        run: cd scripts && go build -o /tmp/geo-aggregator .
+      - name: Test and build
+        run: cd scripts && go test ./... && go build -o /tmp/geo-aggregator .
 
       - name: Run
         env:
@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A source[0-9]*/ db/ README.md geodat/
+          git add -A -- 'source[0-9]*' db/ README.md geodat/
           git diff --cached --quiet && echo "No changes to commit" && exit 0
           LAST_MSG=$(git log -1 --pretty=%s 2>/dev/null || echo "")
           if [[ "$LAST_MSG" == "chore: update geo lists"* ]]; then
@@ -43,7 +43,7 @@ jobs:
           else
             git commit -m "chore: update geo lists $(date -u +%Y-%m-%d)"
           fi
-          git push --force origin HEAD
+          git push --force-with-lease="refs/heads/${GITHUB_REF_NAME}:${GITHUB_SHA}" origin "HEAD:refs/heads/${GITHUB_REF_NAME}"
 
       - name: Cleanup old runs
         if: always()
